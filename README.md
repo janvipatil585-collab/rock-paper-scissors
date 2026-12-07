@@ -4,10 +4,9 @@ A simple and interactive **Rock Paper Scissors** game built using HTML, CSS, and
 
 ## 🎮 Live Demo
 
-<!-- Add your deployed website URL here -->
-[Play the Game](YOUR_LIVE_DEMO_URL)
+## 🎮 Live Demo
 
-## 📸 Project Preview
+[Click here to play Rock Paper Scissors](https://janvipatil585-collab.github.io/rock-paper-scissors/)
 
 
 ## 📸 Project Preview
