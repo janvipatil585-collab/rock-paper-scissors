@@ -11,7 +11,7 @@ A simple and interactive **Rock Paper Scissors** game built using HTML, CSS, and
 
 ![Rock Paper Scissors - Game Screenshot 1](image/ss1.png)
 
-![Rock Paper Scissors - Game Screenshot 2](image/ss2 (2).png)
+![Rock Paper Scissors - Game Screenshot 2](image/ss2.png)
 
 
 
